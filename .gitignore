@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+01_remotion/node_modules/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Remotion / build / temp caches
+.remotion/
+01_remotion/.remotion/
+01_remotion/out/
+01_remotion/build/
+dist/
+_tmp/
+*.log
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo

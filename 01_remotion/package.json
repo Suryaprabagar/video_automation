@@ -1,0 +1,22 @@
+{
+  "name": "ai-gold-rush-remotion",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Lightweight SVG/CSS/React Remotion motion-graphics suite for THE AI GOLD RUSH (tuned for AMD Ryzen 3 7320U / 8 GB RAM / no CUDA).",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render:pilot-720p": "remotion render src/index.ts PilotOpening ../04_renders/pilot_60s/pilot_opening_720p.mp4 --width=1280 --height=720 --fps=24 --concurrency=1 --crf=22",
+    "render:pilot-1080p": "remotion render src/index.ts PilotOpening ../04_renders/pilot_60s/pilot_opening_1080p.mp4 --width=1920 --height=1080 --fps=24 --concurrency=1 --crf=20",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.280",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.280"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "typescript": "5.7.2"
+  }
+}
